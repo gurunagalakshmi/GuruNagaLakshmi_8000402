@@ -1,0 +1,30 @@
+body {
+  background: linear-gradient(180deg, #f8fafc, #ffffff);
+  color: #1f2937;
+}
+
+.hero-banner {
+  background: radial-gradient(circle at top, rgba(13,110,253,0.18), transparent 35%), #ffffff;
+  border-bottom: 1px solid rgba(13,110,253,0.12);
+}
+
+.exercise-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  border: 1px solid rgba(13,110,253,0.12);
+}
+
+.exercise-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0.75rem 1.5rem rgba(13,110,253,0.12);
+}
+
+.demo-panel {
+  border: 1px solid rgba(13,110,253,0.12);
+  border-radius: 0.75rem;
+  padding: 1rem;
+  background: #fff;
+}
+
+.page-header {
+  border-bottom: 1px solid rgba(13,110,253,0.12);
+}

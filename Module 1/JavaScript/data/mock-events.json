@@ -1,0 +1,36 @@
+{
+  "events": [
+    {
+      "name": "Sunset Music Night",
+      "date": "June 18, 2026",
+      "category": "music",
+      "availableSeats": 24,
+      "location": "Riverfront Stage",
+      "description": "Local band showcase with food trucks and family-friendly seating."
+    },
+    {
+      "name": "Garden Harvest Workshop",
+      "date": "June 12, 2026",
+      "category": "workshop",
+      "availableSeats": 18,
+      "location": "Cedar Park",
+      "description": "Hands-on gardening and seasonal planting workshop."
+    },
+    {
+      "name": "Neighborhood Potluck",
+      "date": "June 25, 2026",
+      "category": "community",
+      "availableSeats": 14,
+      "location": "Town Square",
+      "description": "Bring a dish and meet neighbors in a relaxed community setting."
+    },
+    {
+      "name": "Bake & Learn",
+      "date": "July 03, 2026",
+      "category": "food",
+      "availableSeats": 22,
+      "location": "Community Kitchen",
+      "description": "Workshop on baking sourdough, pastries, and family-friendly recipes."
+    }
+  ]
+}

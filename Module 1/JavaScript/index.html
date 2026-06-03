@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Local Community Event Portal</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero-panel">
+      <div>
+        <p class="eyebrow">Community Portal</p>
+        <h1>Local Community Event Portal</h1>
+        <p class="sub-copy">Discover upcoming events, register quickly, and track community engagement.</p>
+      </div>
+      <div class="hero-stats" id="heroStats">
+        <div class="stat-card">
+          <span class="stat-label">Live events</span>
+          <strong id="liveEventCount">0</strong>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">Total registrations</span>
+          <strong id="totalRegistrations">0</strong>
+        </div>
+      </div>
+    </header>
+
+    <section class="controls-grid">
+      <div class="panel search-panel">
+        <div class="panel-heading">
+          <div>
+            <p class="eyebrow">Search & Filter</p>
+            <h2>Find events</h2>
+          </div>
+        </div>
+        <div class="form-row">
+          <label for="searchName">Search by name</label>
+          <input id="searchName" type="text" placeholder="Try 'Baking' or 'Music'" onkeydown="quickSearch(event)" />
+        </div>
+        <div class="form-row">
+          <label for="filterCategory">Filter by category</label>
+          <select id="filterCategory" onchange="applyCategoryFilter(this.value)">
+            <option value="all">All categories</option>
+            <option value="music">Music</option>
+            <option value="workshop">Workshop</option>
+            <option value="community">Community</option>
+            <option value="food">Food</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="panel form-panel">
+        <div class="panel-heading">
+          <div>
+            <p class="eyebrow">Registration form</p>
+            <h2>Sign up</h2>
+          </div>
+        </div>
+        <form id="registrationForm">
+          <div class="form-row">
+            <label for="userName">Name</label>
+            <input type="text" id="userName" name="userName" placeholder="Your name" />
+            <small class="field-error" id="userNameError"></small>
+          </div>
+          <div class="form-row">
+            <label for="userEmail">Email</label>
+            <input type="email" id="userEmail" name="userEmail" placeholder="you@example.com" />
+            <small class="field-error" id="userEmailError"></small>
+          </div>
+          <div class="form-row">
+            <label for="selectedEvent">Event</label>
+            <select id="selectedEvent" name="selectedEvent">
+              <option value="">Choose an event</option>
+            </select>
+            <small class="field-error" id="selectedEventError"></small>
+          </div>
+          <button type="submit" class="primary-btn">Register now</button>
+        </form>
+        <p id="submissionMessage" class="submission-message" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="dashboard-grid">
+      <div class="panel main-panel">
+        <div class="panel-heading split-heading">
+          <div>
+            <p class="eyebrow">Event listing</p>
+            <h2>Upcoming events</h2>
+          </div>
+          <button id="refreshBtn" class="secondary-btn">Refresh async data</button>
+        </div>
+
+        <div id="loadingSpinner" class="spinner hidden" aria-hidden="true">
+          <div class="spinner-ring"></div>
+          <span>Loading community events…</span>
+        </div>
+
+        <div id="eventList" class="event-list"></div>
+      </div>
+
+      <aside class="sidebar-stack">
+        <div class="panel summary-panel">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow">Event insights</p>
+              <h2>Highlights</h2>
+            </div>
+          </div>
+          <div id="eventSummary" class="summary-content"></div>
+        </div>
+
+        <div class="panel music-panel">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow">Music filter</p>
+              <h2>Music events</h2>
+            </div>
+          </div>
+          <ul id="musicList" class="stack-list"></ul>
+        </div>
+
+        <div class="panel note-panel">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow">Modern JavaScript</p>
+              <h2>Framework note</h2>
+            </div>
+          </div>
+          <p>Using jQuery here simplifies DOM updates and animations, while frameworks like React or Vue bring reusable components and more predictable state management.</p>
+        </div>
+      </aside>
+    </section>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="main.js"></script>
+</body>
+</html>

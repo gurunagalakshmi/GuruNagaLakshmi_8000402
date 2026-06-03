@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bootstrap 5 Exercises</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="css/site.css">
+  <link rel="stylesheet" href="css/custom.css">
+</head>
+<body>
+  <div class="hero-banner py-5">
+    <div class="container">
+      <div class="row align-items-center gy-4">
+        <div class="col-lg-8">
+          <p class="badge bg-primary-subtle text-primary mb-3">Bootstrap 5 Practice Workbook</p>
+          <h1 class="display-4 fw-bold">Bootstrap Exercises</h1>
+          <p class="lead text-secondary">A static exercise site covering setup, grid systems, forms, icons, JavaScript plugins, and Sass customization.</p>
+          <div class="d-flex gap-2 flex-wrap">
+            <a href="https://getbootstrap.com/docs/5.3/" class="btn btn-primary" target="_blank" rel="noopener">Bootstrap Docs</a>
+            <a href="README.md" class="btn btn-outline-primary">Project Notes</a>
+          </div>
+        </div>
+        <div class="col-lg-4">
+          <div class="demo-panel shadow-sm">
+            <h2 class="h5 fw-bold">Included demos</h2>
+            <ul class="list-unstyled mb-0">
+              <li><i class="bi bi-check2 text-success"></i> CDN and npm setup</li>
+              <li><i class="bi bi-check2 text-success"></i> Responsive grid and utilities</li>
+              <li><i class="bi bi-check2 text-success"></i> Forms, buttons, cards, navbars</li>
+              <li><i class="bi bi-check2 text-success"></i> Icons, modals, accordions, Sass</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main class="container py-5">
+    <div class="row g-4">
+      <div class="col-md-6 col-xl-4">
+        <article class="card exercise-card h-100">
+          <div class="card-body">
+            <p class="text-primary fw-semibold mb-2">1. Setup</p>
+            <h2 class="card-title h5">Setting Up Bootstrap 5</h2>
+            <p class="card-text text-secondary">CDN setup and npm-based project structure setup examples.</p>
+            <a class="btn btn-sm btn-primary" href="exercises/01-setting-up.html">Open exercise</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-md-6 col-xl-4">
+        <article class="card exercise-card h-100">
+          <div class="card-body">
+            <p class="text-primary fw-semibold mb-2">2. Structure</p>
+            <h2 class="card-title h5">Bootstrap Structure and Files</h2>
+            <p class="card-text text-secondary">Analyze CSS, JS, and icons folders and bundle usage.</p>
+            <a class="btn btn-sm btn-primary" href="exercises/02-structure-and-files.html">Open exercise</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-md-6 col-xl-4">
+        <article class="card exercise-card h-100">
+          <div class="card-body">
+            <p class="text-primary fw-semibold mb-2">3. Grid</p>
+            <h2 class="card-title h5">Responsive Grid Layout</h2>
+            <p class="card-text text-secondary">Mobile-first responsive columns and grid utility examples.</p>
+            <a class="btn btn-sm btn-primary" href="exercises/03-responsive-grid.html">Open exercise</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-md-6 col-xl-4">
+        <article class="card exercise-card h-100">
+          <div class="card-body">
+            <p class="text-primary fw-semibold mb-2">4. Columns</p>
+            <h2 class="card-title h5">Column Layouts and Grid Classes</h2>
+            <p class="card-text text-secondary">Sidebar layouts and equal width column demonstrations.</p>
+            <a class="btn btn-sm btn-primary" href="exercises/04-column-layouts.html">Open exercise</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-md-6 col-xl-4">
+        <article class="card exercise-card h-100">
+          <div class="card-body">
+            <p class="text-primary fw-semibold mb-2">5. Alignment</p>
+            <h2 class="card-title h5">Alignment and Reordering</h2>
+            <p class="card-text text-secondary">Centered alignment and responsive column ordering.</p>
+            <a class="btn btn-sm btn-primary" href="exercises/05-alignment-reordering.html">Open exercise</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-md-6 col-xl-4">
+        <article class="card exercise-card h-100">
+          <div class="card-body">
+            <p class="text-primary fw-semibold mb-2">6. Flexbox</p>
+            <h2 class="card-title h5">Responsive Flexbox Utilities</h2>
+            <p class="card-text text-secondary">Responsive navbar and card alignment using flex utilities.</p>
+            <a class="btn btn-sm btn-primary" href="exercises/06-flexbox-utilities.html">Open exercise</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-md-6 col-xl-4">
+        <article class="card exercise-card h-100">
+          <div class="card-body">
+            <p class="text-primary fw-semibold mb-2">7. Typography</p>
+            <h2 class="card-title h5">Typography Utilities</h2>
+            <p class="card-text text-secondary">Display, lead, muted text, uppercase/lowercase/capitalize.</p>
+            <a class="btn btn-sm btn-primary" href="exercises/07-typography.html">Open exercise</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-md-6 col-xl-4">
+        <article class="card exercise-card h-100">
+          <div class="card-body">
+            <p class="text-primary fw-semibold mb-2">8. Forms</p>
+            <h2 class="card-title h5">Bootstrap Forms</h2>
+            <p class="card-text text-secondary">Registration, login, floating labels, input groups.</p>
+            <a class="btn btn-sm btn-primary" href="exercises/08-forms.html">Open exercise</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-md-6 col-xl-4">
+        <article class="card exercise-card h-100">
+          <div class="card-body">
+            <p class="text-primary fw-semibold mb-2">9. Buttons</p>
+            <h2 class="card-title h5">Buttons and Button Groups</h2>
+            <p class="card-text text-secondary">Contextual buttons, button groups, and toggle examples.</p>
+            <a class="btn btn-sm btn-primary" href="exercises/09-buttons.html">Open exercise</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-md-6 col-xl-4">
+        <article class="card exercise-card h-100">
+          <div class="card-body">
+            <p class="text-primary fw-semibold mb-2">10. Navigation</p>
+            <h2 class="card-title h5">Navbars and Navigation</h2>
+            <p class="card-text text-secondary">Responsive navbar, tabs, pills, and content navigation.</p>
+            <a class="btn btn-sm btn-primary" href="exercises/10-navigation.html">Open exercise</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-md-6 col-xl-4">
+        <article class="card exercise-card h-100">
+          <div class="card-body">
+            <p class="text-primary fw-semibold mb-2">11. Cards</p>
+            <h2 class="card-title h5">Cards and Media Objects</h2>
+            <p class="card-text text-secondary">Profile cards and media object layouts.</p>
+            <a class="btn btn-sm btn-primary" href="exercises/11-cards-media.html">Open exercise</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-md-6 col-xl-4">
+        <article class="card exercise-card h-100">
+          <div class="card-body">
+            <p class="text-primary fw-semibold mb-2">12. Spacing</p>
+            <h2 class="card-title h5">Spacing Utilities</h2>
+            <p class="card-text text-secondary">Margin and padding utility examples for layout refinement.</p>
+            <a class="btn btn-sm btn-primary" href="exercises/12-spacing.html">Open exercise</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-md-6 col-xl-4">
+        <article class="card exercise-card h-100">
+          <div class="card-body">
+            <p class="text-primary fw-semibold mb-2">13. Colors</p>
+            <h2 class="card-title h5">Colors and Backgrounds</h2>
+            <p class="card-text text-secondary">Contextual backgrounds, gradients, and text color treatments.</p>
+            <a class="btn btn-sm btn-primary" href="exercises/13-colors.html">Open exercise</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-md-6 col-xl-4">
+        <article class="card exercise-card h-100">
+          <div class="card-body">
+            <p class="text-primary fw-semibold mb-2">14. Display</p>
+            <h2 class="card-title h5">Display and Visibility</h2>
+            <p class="card-text text-secondary">Responsive hide-show utilities and tablet-only sidebars.</p>
+            <a class="btn btn-sm btn-primary" href="exercises/14-display-visibility.html">Open exercise</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-md-6 col-xl-4">
+        <article class="card exercise-card h-100">
+          <div class="card-body">
+            <p class="text-primary fw-semibold mb-2">15. Borders</p>
+            <h2 class="card-title h5">Borders, Shadows, and Rounded Corners</h2>
+            <p class="card-text text-secondary">Borders, shadows, rounded images, and pill-shaped cards.</p>
+            <a class="btn btn-sm btn-primary" href="exercises/15-borders-shadows.html">Open exercise</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-md-6 col-xl-4">
+        <article class="card exercise-card h-100">
+          <div class="card-body">
+            <p class="text-primary fw-semibold mb-2">16. Positioning</p>
+            <h2 class="card-title h5">Positioning Utilities</h2>
+            <p class="card-text text-secondary">Fixed footer overlays and absolute badge positioning.</p>
+            <a class="btn btn-sm btn-primary" href="exercises/16-positioning.html">Open exercise</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-md-6 col-xl-4">
+        <article class="card exercise-card h-100">
+          <div class="card-body">
+            <p class="text-primary fw-semibold mb-2">17. Icons</p>
+            <h2 class="card-title h5">Icons with Bootstrap Icons</h2>
+            <p class="card-text text-secondary">Bootstrap Icons integration plus icon-only buttons.</p>
+            <a class="btn btn-sm btn-primary" href="exercises/17-icons.html">Open exercise</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-md-6 col-xl-4">
+        <article class="card exercise-card h-100">
+          <div class="card-body">
+            <p class="text-primary fw-semibold mb-2">18. JavaScript</p>
+            <h2 class="card-title h5">Bootstrap JavaScript Plugins</h2>
+            <p class="card-text text-secondary">Modal and accordion demonstrations with bundled Bootstrap JS.</p>
+            <a class="btn btn-sm btn-primary" href="exercises/18-javascript-plugins.html">Open exercise</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-md-6 col-xl-4">
+        <article class="card exercise-card h-100">
+          <div class="card-body">
+            <p class="text-primary fw-semibold mb-2">19. Sass</p>
+            <h2 class="card-title h5">Customization with Sass</h2>
+            <p class="card-text text-secondary">Theme variables and compiled custom Bootstrap stylesheet example.</p>
+            <a class="btn btn-sm btn-primary" href="exercises/19-sass-customization.html">Open exercise</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer class="border-top py-3 bg-white">
+    <div class="container d-flex justify-content-between align-items-center">
+      <p class="mb-0 text-secondary">Bootstrap 5 practice workbook</p>
+      <p class="mb-0 text-secondary">&copy; <span data-year></span></p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/site.js"></script>
+</body>
+</html>

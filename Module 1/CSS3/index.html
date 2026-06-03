@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Local Community Event Portal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    body {
+      background-color: #071126;
+      background-image: linear-gradient(rgba(7, 17, 38, 0.8), rgba(7, 17, 38, 0.9));
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand-block">
+      <p class="eyebrow">Neighborhood Hub</p>
+      <h1 style="color: red;">Local Community Event Portal</h1>
+    </div>
+    <nav aria-label="Main navigation">
+      <ul class="main-nav">
+        <li><a href="#events">Events</a></li>
+        <li><a href="#schedule">Schedule</a></li>
+        <li><a href="#news">News</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero-banner" id="mainHeader">
+      <div class="hero-copy">
+        <p class="eyebrow">City council partner</p>
+        <h2>Discover local moments, workshops, and neighborhood stories.</h2>
+        <p class="lead">
+          A vibrant landing page for community events, volunteer drives, and city updates.
+          Explore upcoming opportunities, review the event calendar, and read the latest bulletin.
+        </p>
+        <a class="cta-button" href="#events">Explore events</a>
+      </div>
+      <div class="hero-highlight">
+        <p>Next featured meetup</p>
+        <strong>Saturday, 6 PM</strong>
+        <span>Riverfront cleanup & food drive</span>
+      </div>
+    </section>
+
+    <section class="section" id="events">
+      <div class="section-heading">
+        <p class="eyebrow">Community showcases</p>
+        <h2>Featured event cards</h2>
+      </div>
+      <div class="events-grid">
+        <article class="eventCard">
+          <span class="event-tag">Family</span>
+          <h3>Garden Workshop</h3>
+          <p>
+            Learn beginner-friendly gardening tips and build a shared plant pot for your block.
+          </p>
+        </article>
+
+        <article class="eventCard">
+          <span class="event-tag">Health</span>
+          <h3>Senior Wellness Walk</h3>
+          <p>
+            Join guided movement sessions and local health counseling in the downtown park.
+          </p>
+        </article>
+
+        <article class="eventCard">
+          <span class="event-tag">Arts</span>
+          <h3>Open Mic Night</h3>
+          <p>
+            Celebrate neighborhood talent with music, spoken word, and community storytelling.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="schedule">
+      <div class="section-heading">
+        <p class="eyebrow">Admin view</p>
+        <h2>Weekly event table</h2>
+      </div>
+      <table>
+        <thead>
+          <tr>
+            <th>Day</th>
+            <th>Event</th>
+            <th>Location</th>
+            <th>Attendees</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Mon</td>
+            <td>Planning Circle</td>
+            <td>Community Hall</td>
+            <td>24</td>
+          </tr>
+          <tr>
+            <td>Tue</td>
+            <td>Library Reading Hour</td>
+            <td>Central Library</td>
+            <td>18</td>
+          </tr>
+          <tr>
+            <td>Wed</td>
+            <td>Food Pantry Volunteering</td>
+            <td>East Wing</td>
+            <td>31</td>
+          </tr>
+          <tr>
+            <td>Thu</td>
+            <td>Art in the Park</td>
+            <td>Oak Street</td>
+            <td>22</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="section" id="news">
+      <div class="section-heading">
+        <p class="eyebrow">Bulletin</p>
+        <h2>Community news in columns</h2>
+      </div>
+      <article class="news-article">
+        <p>
+          The local portal now highlights stories from neighborhood associations, park improvements,
+          volunteer drives, and cultural programs. The design uses multi-column text to mimic a
+          newspaper layout, making it easy to scan announcements and important dates at a glance.
+        </p>
+        <p>
+          Community leaders encouraged residents to share short updates, event photos, and feedback.
+          The newsletter also includes practical reminders for transportation, accessibility, and
+          parking information so everyone can participate comfortably.
+        </p>
+        <p>
+          Residents can browse upcoming workshops, compare event schedules, and review archived notes
+          without leaving the portal. Flexible spacing and responsive layouts keep the bulletin readable
+          on phones, tablets, and desktop screens.
+        </p>
+      </article>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="section-heading">
+        <p class="eyebrow">Feedback</p>
+        <h2>Form styling</h2>
+      </div>
+      <form class="contact-form">
+        <label>
+          Name
+          <input type="text" name="name" placeholder="Your name" />
+        </label>
+        <label>
+          Email
+          <input type="email" name="email" placeholder="you@example.com" />
+        </label>
+        <label>
+          Message
+          <textarea name="message" rows="4" placeholder="Share an update"></textarea>
+        </label>
+        <button type="submit">Send note</button>
+      </form>
+
+      <div class="visibility-demo" aria-hidden="true">
+        This text uses <strong>visibility: hidden</strong>, so it keeps its space in the layout.
+      </div>
+      <div class="display-demo" aria-hidden="true">
+        This text uses <strong>display: none</strong>, so it disappears from the layout.
+      </div>
+    </section>
+  </main>
+</body>
+</html>
